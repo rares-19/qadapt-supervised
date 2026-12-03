@@ -1,0 +1,9 @@
+qarray
+numpy
+matplotlib
+pandas
+pyarrow
+duckdb
+scipy
+torch
+jupyter
